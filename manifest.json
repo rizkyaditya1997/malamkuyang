@@ -1,0 +1,22 @@
+{
+ "name": "100 Malam di Borneo",
+ "short_name": "100 Malam",
+ "lang": "id",
+ "start_url": "./",
+ "scope": "./",
+ "display": "fullscreen",
+ "display_override": [
+  "fullscreen",
+  "standalone"
+ ],
+ "background_color": "#07110f",
+ "theme_color": "#07110f",
+ "icons": [
+  {
+   "src": "icon.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
